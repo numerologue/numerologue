@@ -2,8 +2,6 @@
 
 ## 👾 About Me  
 - Passionate about **Cybersecurity**, **Ethical Hacking**, and **Cryptography** 🔐
-- Developer focusing on **Python** 💻
-- Btw I'm **Military** ✈️
 
 ---
 
