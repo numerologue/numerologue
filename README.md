@@ -1,32 +1,29 @@
-<h1 align="center"> Numerologue 🛡️</h1>
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Numerologue — Pentester · BTS SIO SISR student" />
+</p>
 
-## 👾 About Me  
-- Passionate about **Cybersecurity**, **Ethical Hacking**, and **Cryptography** 🔐
+<img src="assets/title-about.svg" height="56" alt="About me" />
 
----
+- ▸ BTS SIO student, **SISR option** (networks &amp; systems)
+- ▸ Passionate about **cybersecurity**, **ethical hacking** and **cryptography**
+- ▸ Currently solving **CTF challenges** and writing write-ups
+- ▸ Speaks French · English · Russian
 
-## ⚡ Skills & Tools  
-<div align="center">
+<img src="assets/title-skills.svg" height="56" alt="My skills" />
 
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+<p align="center">
+  <img src="assets/skills.svg" width="100%" alt="Networks, Systems, Virtualization, OSINT, Web Pentesting, AI Pentesting, Cryptography" />
+</p>
 
-</div>
+<img src="assets/title-tools.svg" height="56" alt="My tools" />
 
----
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Blender, Cisco Packet Tracer, DeepSeek, Docker, Figma, Git, GitHub, HTML / CSS, MobaXterm, Obsidian, Python, VS Code" />
+</p>
 
-## 🕵️ Current Projects  
-- 📂 **CTF Writeups & Challenges**  
+<img src="assets/title-projects.svg" height="56" alt="Projects" />
 
----
-
-## 🌐 Find Me Online  
-[![Portfolio Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://YOUR-WEBSITE.com)  
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN) -->
-<!-- [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/YOUR-USERNAME) -->
-<!-- [![HackTheBox](https://img.shields.io/badge/HackTheBox-111927?style=for-the-badge&logo=hackthebox&logoColor=green)](https://app.hackthebox.com/profile/YOUR-ID) -->
-[![Root-Me](https://img.shields.io/badge/Root--Me-Challenges-red?style=for-the-badge&logo=underground&logoColor=white)](https://www.root-me.org/Iryr)  
-
----
-
-> *"The quieter you become, the more you can hear."* – Ram Dass  
+<p align="center">
+  <a href="https://github.com/numerologue/LookBlox"><img src="assets/project-lookblox.svg" width="49%" alt="LookBlox — OSINT Discord bot (Python)" /></a>
+  <img src="assets/project-pwn4love.svg" width="49%" alt="Pwn4Love — cybersecurity learning platform (archived)" />
+</p>
